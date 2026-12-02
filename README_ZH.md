@@ -3,7 +3,7 @@
 **在真实设备上站得住的首次启动流程。** 引导轮播、权限申请预热、以及跟随控件的聚光灯功能导览——**零第三方依赖**。
 
 <p align="center">
-  <img src="showcase/screens-overview.png" alt="九张实景截图" width="900">
+  <img src="showcase/screens-overview.png?raw=true" alt="九张实景截图" width="900">
 </p>
 
 > **本仓库是展示页，完整源码是商业套件：**

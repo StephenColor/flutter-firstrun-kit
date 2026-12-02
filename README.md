@@ -6,7 +6,7 @@ between "not now" and "never again", and coach marks that follow the widget they
 point at — with **zero third-party dependencies**.
 
 <p align="center">
-  <img src="showcase/screens-overview.png" alt="Nine screens: onboarding light and dark, permission primer, permanent-denial recovery, home, and two spotlight tour steps" width="900">
+  <img src="showcase/screens-overview.png?raw=true" alt="Nine screens: onboarding light and dark, permission primer, permanent-denial recovery, home, and two spotlight tour steps" width="900">
 </p>
 
 > **This repository is the showcase.** The full source is a commercial kit:
