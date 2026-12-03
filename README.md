@@ -11,7 +11,7 @@ point at — with **zero third-party dependencies**.
 
 > **This repository is the showcase.** The full source is a commercial kit:
 > **[Gumroad — $2.90](https://stephencolor.gumroad.com/l/flutter-firstrun-kit)** ·
-> [Codester — $15](https://www.codester.com/StephenColor)
+> [Codester — $15](https://www.codester.com/items/77939/firstrun-kit-flutter-onboarding-tour-ui)
 
 ## Why another onboarding kit
 

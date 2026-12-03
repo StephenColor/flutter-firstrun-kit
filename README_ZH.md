@@ -8,7 +8,7 @@
 
 > **本仓库是展示页，完整源码是商业套件：**
 > **[Gumroad — $2.90](https://stephencolor.gumroad.com/l/flutter-firstrun-kit)** ·
-> [Codester — $15](https://www.codester.com/StephenColor)
+> [Codester — $15](https://www.codester.com/items/77939/firstrun-kit-flutter-onboarding-tour-ui)
 
 ## 这套东西解决什么
 
