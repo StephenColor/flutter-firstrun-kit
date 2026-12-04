@@ -22,8 +22,10 @@ every app answers them badly:
    overflows at a 3.0× text scale, the illustration is a placeholder PNG, and
    Skip is missing on the last page.
 2. **Can I trust you?** A raw system prompt with no explanation gets denied — and
-   after two denials iOS stops asking. The reason has to come first, and a
-   permanent denial has to lead somewhere other than a dead end.
+   on iOS the first denial is already permanent: the system shows the dialog once
+   and only Settings can undo it (Android 11+ stops asking after the second
+   denial). The reason has to come first, and a permanent denial has to lead
+   somewhere other than a dead end.
 3. **Where is everything?** A tour whose card covers the button it explains is
    worse than no tour.
 
@@ -51,8 +53,9 @@ permanently denied permission, the widget that scrolled away, the 320 dp phone a
 
 ## The parts that are usually skipped
 
-**Permanent denial is not a denial.** After the OS stops showing the dialog, the
-card becomes the Settings path, an "Open Settings" button, "I turned it on", and
+**Permanent denial is not a denial.** After the OS stops showing the dialog —
+immediately on iOS, after the second refusal on Android 11+ — the card becomes the
+Settings path, an "Open Settings" button, "I turned it on", and
 "Not now" — and the status is re-read when the app resumes.
 
 **A failed platform call is not a skip.** If the gateway throws, the request stays
