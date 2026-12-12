@@ -1,5 +1,9 @@
 # FirstRun Kit for Flutter
 
+> ### 🎮 [Try the interactive live demo →](https://stephencolor.github.io/flutter-ai-starter-kit/)
+>
+> A clickable HTML demo of the kits in this series — streamed markdown chat, a full voice turn and a kanban board — and all ten kits in one place. No install, no signup.
+
 **Onboarding, permission priming and a spotlight tour that survive real devices.**
 A carousel with painted artwork, a permission flow that knows the difference
 between "not now" and "never again", and coach marks that follow the widget they

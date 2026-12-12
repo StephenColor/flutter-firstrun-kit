@@ -1,5 +1,9 @@
 # FirstRun Kit for Flutter（中文）
 
+> ### 🎮 [在线交互试玩 →](https://stephencolor.github.io/flutter-ai-starter-kit/)
+>
+> 这一系列套件的可点击 HTML 演示：流式 Markdown 对话、一次完整语音回合、一块看板，十款套件一页看完。不用安装、不用注册。
+
 **在真实设备上站得住的首次启动流程。** 引导轮播、权限申请预热、以及跟随控件的聚光灯功能导览——**零第三方依赖**。
 
 <p align="center">
