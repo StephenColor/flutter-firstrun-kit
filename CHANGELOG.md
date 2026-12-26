@@ -3,6 +3,26 @@
 All notable changes to `flutter_firstrun_kit`. The kit is sold as source; each
 release is a complete drop-in replacement for `lib/`.
 
+## 1.0.1 — 2026-12-26
+
+### A status read can no longer undo a permanent denial
+
+- `PermissionController.recheckAfterSettings()` used to overwrite the recorded
+  outcome with whatever `gateway.status()` returned. Some platforms report a
+  permission that only Settings can change as a plain `denied` from a status
+  read (only a prompt tells the two apart), so returning from Settings turned a
+  recorded `permanentlyDenied` into `denied`: `isBlockedOnCurrent` flipped to
+  false, the recovery card disappeared and the Allow button re-armed a prompt
+  the OS refuses to show. A recorded `permanentlyDenied` / `restricted` now
+  survives any weaker status and is replaced only by a real grant (`granted` /
+  `limited`, which advances) or by a status that itself needs Settings.
+- `PermissionGateway.status()` doc now states the contract: a gateway that can
+  only report `denied` is still safe.
+- New test in `test/permissions/permission_controller_test.dart`: a plain
+  `denied` status never relaxes a recorded permanent denial, `restricted`
+  stays blocking, and a real grant still advances.
+- 180 tests (was 179), `flutter analyze` clean.
+
 ## 1.0.0 — 2026-12-02
 
 First release.

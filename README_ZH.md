@@ -34,7 +34,7 @@ FirstRun Kit 把这些"难看的中间状态"一起实现了：永久拒绝、�
 | **首启门控** | 版本化 JSON 记录、引导/导览完成标记、写入串行化、设置内重播、可插拔存储接口 |
 | **主题** | 一个种子色生成深浅主题、可选字体、状态栏与导航栏字色、48dp 触控目标 |
 | **演示** | *Lumen* 习惯打卡 App，完整跑通全流程，含相机永久拒绝场景 |
-| **质量** | `flutter analyze` 0 issue、**179 项测试**、320dp 下 2.0×/3.0× 字号、深浅主题、RTL、键盘弹起，ZIP 解压后复测 |
+| **质量** | `flutter analyze` 0 issue、**180 项测试**、320dp 下 2.0×/3.0× 字号、深浅主题、RTL、键盘弹起，ZIP 解压后复测 |
 
 ## 通常被跳过的细节
 
@@ -48,7 +48,7 @@ FirstRun Kit 把这些"难看的中间状态"一起实现了：永久拒绝、�
 ```bash
 flutter pub get
 flutter analyze        # No issues found!
-flutter test           # 179 项全过
+flutter test           # 180 项全过
 ```
 
 ## 截图
@@ -76,7 +76,7 @@ Flutter、Dart 为 Google LLC 的商标，本套件与 Google 无关联。
 
 ## Flutter Production Suite 全家桶
 
-十款零依赖 Flutter 套件，合计 1,699 项测试。本仓是其中之一——[10-in-1 全家桶](https://stephencolor.gumroad.com/l/flutter-production-suite) 一次拿到全部十款，**$14.90**，逐款单买则要 $19.00。
+十款零依赖 Flutter 套件，合计 1,731 项测试。本仓是其中之一——[10-in-1 全家桶](https://stephencolor.gumroad.com/l/flutter-production-suite) 一次拿到全部十款，**$14.90**，逐款单买则要 $19.00。
 
 <p align="center">
   <a href="https://stephencolor.gumroad.com/l/flutter-production-suite">

@@ -53,7 +53,7 @@ permanently denied permission, the widget that scrolled away, the 320 dp phone a
 | **First-run gate** | Versioned JSON record, onboarding and tour completion flags, serialised writes, replay from Settings, pluggable store interface |
 | **Theme** | Light and dark from one seed colour, optional font family, status and navigation bar styling, 48 dp touch targets |
 | **Demo** | *Lumen*, a habit tracker running the whole flow, including a permanently denied camera prompt |
-| **Quality** | `flutter analyze` clean, **179 tests**, 320 dp at 2.0× and 3.0× text, light/dark, RTL, keyboard insets, ZIP re-tested from a clean directory |
+| **Quality** | `flutter analyze` clean, **180 tests**, 320 dp at 2.0× and 3.0× text, light/dark, RTL, keyboard insets, ZIP re-tested from a clean directory |
 
 ## The parts that are usually skipped
 
@@ -78,7 +78,7 @@ version, and shows the app rather than trapping a user when storage fails.
 ```bash
 flutter pub get
 flutter analyze        # No issues found!
-flutter test           # 179 tests
+flutter test           # 180 tests
 ```
 
 The suite covers controller transitions, tour geometry at nine screen sizes,
@@ -116,7 +116,7 @@ Google.
 
 ## The Flutter Production Suite
 
-Ten zero-dependency Flutter kits, 1,699 tests between them. This one is part of the series — the
+Ten zero-dependency Flutter kits, 1,731 tests between them. This one is part of the series — the
 [10-in-1 bundle](https://stephencolor.gumroad.com/l/flutter-production-suite) is all ten for **$14.90**, against $19.00 bought one at a time.
 
 <p align="center">
