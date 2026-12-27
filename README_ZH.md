@@ -11,7 +11,7 @@
 </p>
 
 > **本仓库是展示页，完整源码是商业套件：**
-> **[Gumroad — $1.90](https://stephencolor.gumroad.com/l/flutter-firstrun-kit)** ·
+> **[Gumroad — $1.90](https://stephencolor.gumroad.com/l/flutter-firstrun-kit?utm_source=github&utm_medium=repo&utm_campaign=flutter-firstrun-kit)** ·
 > [Codester — $15](https://www.codester.com/items/77939/firstrun-kit-flutter-onboarding-tour-ui)
 
 ## 这套东西解决什么
@@ -76,10 +76,10 @@ Flutter、Dart 为 Google LLC 的商标，本套件与 Google 无关联。
 
 ## Flutter Production Suite 全家桶
 
-十款零依赖 Flutter 套件，合计 1,731 项测试。本仓是其中之一——[10-in-1 全家桶](https://stephencolor.gumroad.com/l/flutter-production-suite) 一次拿到全部十款，**$14.90**，逐款单买则要 $19.00。
+十款零依赖 Flutter 套件，合计 1,731 项测试。本仓是其中之一——[10-in-1 全家桶](https://stephencolor.gumroad.com/l/flutter-production-suite?utm_source=github&utm_medium=repo&utm_campaign=flutter-firstrun-kit) 一次拿到全部十款，**$14.90**，逐款单买则要 $19.00。
 
 <p align="center">
-  <a href="https://stephencolor.gumroad.com/l/flutter-production-suite">
+  <a href="https://stephencolor.gumroad.com/l/flutter-production-suite?utm_source=github&utm_medium=repo&utm_campaign=flutter-firstrun-kit">
     <img src="showcase/series-cover-1280x720.png" alt="Flutter Production Suite 十款套件" width="880">
   </a>
 </p>

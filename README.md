@@ -14,7 +14,7 @@ point at — with **zero third-party dependencies**.
 </p>
 
 > **This repository is the showcase.** The full source is a commercial kit:
-> **[Gumroad — $1.90](https://stephencolor.gumroad.com/l/flutter-firstrun-kit)** ·
+> **[Gumroad — $1.90](https://stephencolor.gumroad.com/l/flutter-firstrun-kit?utm_source=github&utm_medium=repo&utm_campaign=flutter-firstrun-kit)** ·
 > [Codester — $15](https://www.codester.com/items/77939/firstrun-kit-flutter-onboarding-tour-ui)
 
 ## Why another onboarding kit
@@ -117,10 +117,10 @@ Google.
 ## The Flutter Production Suite
 
 Ten zero-dependency Flutter kits, 1,731 tests between them. This one is part of the series — the
-[10-in-1 bundle](https://stephencolor.gumroad.com/l/flutter-production-suite) is all ten for **$14.90**, against $19.00 bought one at a time.
+[10-in-1 bundle](https://stephencolor.gumroad.com/l/flutter-production-suite?utm_source=github&utm_medium=repo&utm_campaign=flutter-firstrun-kit) is all ten for **$14.90**, against $19.00 bought one at a time.
 
 <p align="center">
-  <a href="https://stephencolor.gumroad.com/l/flutter-production-suite">
+  <a href="https://stephencolor.gumroad.com/l/flutter-production-suite?utm_source=github&utm_medium=repo&utm_campaign=flutter-firstrun-kit">
     <img src="showcase/series-cover-1280x720.png" alt="The ten kits of the Flutter Production Suite" width="880">
   </a>
 </p>
